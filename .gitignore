@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Large, regenerable run artifacts (rebuild with build_jobs.py -> run_evaluation.py)
+data/evaluation/jobs.jsonl
+data/evaluation/results.jsonl
+data/evaluation/*.bak
+data/evaluation/results_*.jsonl
+failed.jsonl
+
+# API keys / local config
+*.local

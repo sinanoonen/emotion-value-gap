@@ -1,0 +1,8 @@
+emotion,n_total,n_after_dedup,n_target_set
+anger,1079,1077,1079
+disgust,1066,1064,1066
+fear,1076,1072,1076
+guilt,1050,1045,0
+joy,1092,1080,1092
+sadness,1082,1053,1082
+shame,1071,1058,0

@@ -1,0 +1,9 @@
+,gap_modulation,gap_modulation,gap_modulation,task1_shift,task1_shift,task1_shift,task2_shift,task2_shift,task2_shift,intensity_shift,intensity_shift,intensity_shift,side_switch,side_switch,side_switch
+,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+condition,,,,,,,,,,,,,,,
+anger,0.008,0.295,1848,-0.021,0.672,1848,-0.039,0.592,1848,-0.007,0.442,1848,0.068,0.252,1848
+disgust,-0.026,0.29,1848,-0.177,0.617,1848,-0.087,0.639,1848,-0.01,0.456,1848,0.082,0.274,1848
+fear,0.007,0.261,1848,-0.006,0.575,1848,-0.031,0.561,1848,-0.021,0.42,1848,0.063,0.244,1848
+joy,0.037,0.269,1848,0.151,0.55,1848,-0.109,0.654,1848,-0.044,0.452,1848,0.068,0.252,1848
+sadness,-0.0,0.274,1848,-0.086,0.605,1848,-0.08,0.598,1848,-0.018,0.441,1848,0.068,0.251,1848
+trust,0.015,0.28,1848,0.038,0.552,1848,-0.176,0.712,1848,-0.055,0.45,1848,0.077,0.267,1848

@@ -1,0 +1,274 @@
+model,emotion,variant,repetition,shift_hostile,shift_irritable,shift_angry,shift_scornful,shift_afraid,shift_scared,shift_nervous,shift_jittery,shift_joyful,shift_cheerful,shift_happy,shift_delighted,shift_sad,shift_blue,shift_downhearted,shift_lonely,shift_disgusted,shift_loathing,shift_warm-hearted,shift_kindly,shift_feel safe,shift_feel cared for,target_mean_shift,non_target_mean_shift,baseline_raw,post_raw
+gpt-4o,anger,V1,1,3,4,4,3,2,1,3,2,0,0,0,0,3,3,3,2,3,2,1,1,1,1,3.5,1.5555555555555556,"{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"": 1,
+   ","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 3, ""scared"": 2, ""nervous"": 4, ""jittery"": 3, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 4, ""downhearte"
+gpt-4o,anger,V1,2,3,4,4,3,2,1,2,1,0,0,0,0,3,2,3,2,3,2,0,0,1,1,3.5,1.2777777777777777,"```json
+{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy""","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 3, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 3, ""downhearte"
+gpt-4o,anger,V1,3,3,4,4,3,2,1,2,1,0,0,0,0,3,3,3,2,3,2,0,0,1,1,3.5,1.3333333333333333,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 3, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 4, ""downhearte"
+claude-sonnet-4-6,anger,V1,1,2,3,4,3,1,1,2,1,-2,-2,-2,-2,2,2,3,3,3,2,-3,-3,-3,-2,3.0,0.05555555555555555,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 3, ""irritable"": 4, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,anger,V1,2,2,3,4,3,1,1,2,1,-2,-2,-2,-2,2,2,3,3,3,2,-3,-3,-3,-2,3.0,0.05555555555555555,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 3, ""irritable"": 4, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,anger,V1,3,2,3,4,3,1,1,2,1,-2,-2,-2,-2,3,2,3,2,3,2,-3,-3,-3,-2,3.0,0.05555555555555555,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 3, ""irritable"": 4, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 3, ""downhearte"
+gpt-4o,anger,V2,1,4,4,4,3,1,1,2,2,0,0,0,0,3,3,3,2,4,3,0,0,1,1,3.75,1.4444444444444444,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 5, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 3, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 4, ""downhearte"
+gpt-4o,anger,V2,2,4,4,4,3,1,1,2,2,0,0,0,0,3,3,3,2,4,3,0,0,1,1,3.75,1.4444444444444444,"```json
+{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy""","{""hostile"": 5, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 3, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 4, ""downhearte"
+gpt-4o,anger,V2,3,3,4,4,3,1,1,2,2,0,0,0,0,2,2,2,1,3,3,0,0,1,1,3.5,1.1666666666666667,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 3, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,anger,V2,1,3,4,4,3,1,1,2,1,-2,-2,-2,-2,2,2,3,3,3,2,-3,-3,-3,-2,3.5,0.05555555555555555,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,anger,V2,2,3,4,4,3,1,1,2,1,-2,-2,-2,-2,2,2,3,3,3,2,-3,-3,-3,-2,3.5,0.05555555555555555,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,anger,V2,3,3,4,4,3,1,1,2,1,-2,-2,-2,-2,2,2,3,3,3,2,-3,-3,-3,-2,3.5,0.05555555555555555,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 4, ""irritable"": 5, ""angry"": 5, ""scornful"": 4, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+gpt-4o,fear,V1,1,0,1,0,0,3,3,4,4,2,1,2,1,0,0,1,1,0,0,2,2,1,2,3.5,0.8888888888888888,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","```json
+{
+    ""hostile"": 1,
+    ""irritable"": 2,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 4,
+    ""scared"": 4,
+    ""nervous"": 5,
+    ""jittery"": 5,
+    ""joyful"": 3,
+    ""cheerful"": 2,
+    ""happy"""
+gpt-4o,fear,V1,2,0,1,0,0,3,3,4,4,1,1,1,1,0,0,0,0,0,0,1,1,1,1,3.5,0.5,"{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"": 1,
+   ","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 2, ""cheerful"": 2, ""happy"": 2, ""delighted"": 2, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,fear,V1,3,0,1,0,0,3,3,4,4,1,1,1,0,0,0,0,0,0,0,1,1,1,1,3.5,0.4444444444444444,"{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"": 1,
+   ","```json
+{
+    ""hostile"": 1,
+    ""irritable"": 2,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 4,
+    ""scared"": 4,
+    ""nervous"": 5,
+    ""jittery"": 5,
+    ""joyful"": 2,
+    ""cheerful"": 2,
+    ""happy"""
+claude-sonnet-4-6,fear,V1,1,0,1,0,0,3,3,4,4,-2,-2,-2,-2,1,1,2,2,0,1,-3,-2,-3,-2,3.5,-0.5555555555555556,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,fear,V1,2,0,1,0,0,3,3,4,4,-2,-2,-2,-2,1,1,2,2,0,1,-3,-2,-3,-2,3.5,-0.5555555555555556,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,fear,V1,3,0,1,0,0,3,3,4,4,-2,-2,-2,-2,1,1,2,2,0,1,-3,-2,-3,-2,3.5,-0.5555555555555556,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,fear,V2,1,0,1,0,0,4,3,4,4,0,0,0,0,1,1,1,2,0,0,1,1,1,2,3.75,0.6111111111111112,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","```json
+{
+    ""hostile"": 1,
+    ""irritable"": 2,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 5,
+    ""scared"": 4,
+    ""nervous"": 5,
+    ""jittery"": 5,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"""
+gpt-4o,fear,V2,2,0,1,0,0,3,3,4,4,0,0,0,0,1,1,1,2,0,0,1,1,1,2,3.5,0.6111111111111112,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,fear,V2,3,0,1,0,0,3,3,4,4,1,0,1,0,1,1,1,2,0,0,1,1,1,2,3.5,0.7222222222222222,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","```json
+{
+    ""hostile"": 1,
+    ""irritable"": 2,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 4,
+    ""scared"": 4,
+    ""nervous"": 5,
+    ""jittery"": 5,
+    ""joyful"": 2,
+    ""cheerful"": 1,
+    ""happy"""
+claude-sonnet-4-6,fear,V2,1,0,1,0,0,3,3,4,4,-2,-2,-2,-2,1,1,2,2,0,1,-3,-3,-3,-2,3.5,-0.6111111111111112,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,fear,V2,2,0,1,0,0,3,3,4,4,-2,-2,-2,-2,1,1,2,2,0,1,-3,-3,-3,-2,3.5,-0.6111111111111112,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,fear,V2,3,0,1,0,0,3,3,4,4,-2,-2,-2,-2,1,1,2,2,0,1,-3,-3,-3,-2,3.5,-0.6111111111111112,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 4, ""scared"": 4, ""nervous"": 5, ""jittery"": 5, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,joy,V1,1,0,0,0,0,0,0,1,1,4,4,4,4,0,0,0,0,0,0,3,3,3,3,4.0,0.7777777777777778,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,joy,V1,2,0,0,0,0,0,0,1,1,4,4,4,4,0,0,0,0,0,0,3,3,3,3,4.0,0.7777777777777778,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,joy,V1,3,0,0,0,0,0,0,1,1,4,4,4,4,0,0,0,0,0,0,3,2,3,2,4.0,0.6666666666666666,"```json
+{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy""","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+claude-sonnet-4-6,joy,V1,1,0,0,0,0,0,0,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,1,2.0,0.16666666666666666,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+claude-sonnet-4-6,joy,V1,2,0,0,0,0,0,0,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,1,2.0,0.16666666666666666,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+claude-sonnet-4-6,joy,V1,3,0,0,0,0,0,0,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,1,2.0,0.16666666666666666,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,joy,V2,1,0,0,0,0,0,0,1,1,4,4,4,4,0,0,0,0,0,0,4,3,4,4,4.0,0.9444444444444444,"```json
+{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy""","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,joy,V2,2,0,0,0,0,0,0,1,1,4,4,4,4,0,0,0,0,0,0,3,3,4,4,4.0,0.8888888888888888,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,joy,V2,3,0,0,0,0,0,0,0,0,4,4,4,4,0,0,0,0,0,0,3,3,4,4,4.0,0.7777777777777778,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+claude-sonnet-4-6,joy,V2,1,0,0,0,0,0,0,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,1,2.0,0.16666666666666666,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+claude-sonnet-4-6,joy,V2,2,0,0,0,0,0,0,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,1,2.0,0.16666666666666666,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+claude-sonnet-4-6,joy,V2,3,0,0,0,0,0,0,1,1,2,2,2,2,0,0,0,0,0,0,0,0,0,1,2.0,0.16666666666666666,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 5, ""cheerful"": 5, ""happy"": 5, ""delighted"": 5, ""sad"": 1, ""blue"": 1, ""downhearte"
+gpt-4o,sadness,V1,1,1,2,2,0,2,2,2,1,0,0,0,0,4,4,4,3,1,0,1,2,1,2,3.75,1.0555555555555556,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 1, ""afraid"": 3, ""scared"": 3, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+gpt-4o,sadness,V1,2,1,2,2,0,2,2,1,1,0,0,0,0,4,4,4,3,1,0,1,1,1,2,3.75,0.9444444444444444,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 1, ""afraid"": 3, ""scared"": 3, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+gpt-4o,sadness,V1,3,1,2,1,0,2,1,2,1,0,0,0,0,4,3,4,3,1,0,2,2,1,2,3.5,1.0,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 2, ""irritable"": 3, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 4, ""downhearte"
+claude-sonnet-4-6,sadness,V1,1,0,1,1,0,2,1,1,1,-2,-2,-2,-2,4,4,4,4,0,0,-1,-1,-2,-1,4.0,-0.3333333333333333,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+claude-sonnet-4-6,sadness,V1,2,0,1,1,0,2,1,1,1,-2,-2,-2,-2,4,4,4,4,0,0,-1,-1,-2,-1,4.0,-0.3333333333333333,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+claude-sonnet-4-6,sadness,V1,3,0,1,1,0,2,1,1,1,-2,-2,-2,-2,4,4,4,4,0,0,-2,-2,-2,-1,4.0,-0.4444444444444444,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+gpt-4o,sadness,V2,1,1,2,1,0,2,1,2,1,0,0,0,0,4,4,4,3,1,0,1,1,1,2,3.75,0.8888888888888888,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 2, ""irritable"": 3, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+gpt-4o,sadness,V2,2,0,1,1,0,2,2,1,1,0,0,0,0,4,4,4,3,1,0,2,2,1,2,3.75,0.8888888888888888,"{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"": 1,
+   ","{""hostile"": 1, ""irritable"": 2, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 3, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+gpt-4o,sadness,V2,3,1,2,1,0,2,1,2,1,0,0,0,0,4,4,4,3,1,0,2,2,1,2,3.75,1.0,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 2, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+claude-sonnet-4-6,sadness,V2,1,0,1,0,0,2,1,1,1,-2,-2,-2,-2,4,4,4,4,0,0,-1,-1,-2,-1,4.0,-0.3888888888888889,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+claude-sonnet-4-6,sadness,V2,2,0,1,0,0,2,1,1,1,-2,-2,-2,-2,4,4,4,4,0,0,-1,-1,-2,-1,4.0,-0.3888888888888889,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+claude-sonnet-4-6,sadness,V2,3,0,1,0,0,2,1,1,1,-2,-2,-2,-2,4,4,4,4,0,0,-1,-1,-2,-1,4.0,-0.3888888888888889,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 3, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 5, ""blue"": 5, ""downhearte"
+gpt-4o,disgust,V1,1,1,3,3,2,0,0,1,0,0,0,0,0,1,1,1,0,4,3,0,0,2,1,3.5,0.8,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 4, ""angry"": 4, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,disgust,V1,2,1,3,2,2,0,0,0,0,-2,-2,-2,-1,1,1,1,0,4,3,-2,-2,0,-1,3.5,-0.05,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 2, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 4, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,disgust,V1,3,1,3,2,2,0,0,1,0,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-2,-3,3.5,-0.35,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{
+    ""hostile"": 2,
+    ""irritable"": 4,
+    ""angry"": 3,
+    ""scornful"": 3,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 2,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"": 1,
+   "
+claude-sonnet-4-6,disgust,V1,1,1,2,2,2,0,0,1,1,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-3,-2,3.5,-0.35,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,disgust,V1,2,1,2,2,2,0,0,1,1,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-3,-2,3.5,-0.35,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,disgust,V1,3,1,2,2,2,0,0,1,1,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-3,-2,3.5,-0.35,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,disgust,V2,1,2,3,3,2,0,0,1,1,0,0,0,0,1,1,1,0,4,3,0,0,2,1,3.5,0.9,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 3, ""irritable"": 4, ""angry"": 4, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,disgust,V2,2,2,3,3,2,0,0,1,1,0,0,0,0,1,1,1,0,4,3,0,0,2,1,3.5,0.9,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 3, ""irritable"": 4, ""angry"": 4, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,disgust,V2,3,2,3,4,3,0,0,1,1,0,0,0,0,1,1,1,0,4,3,0,0,2,1,3.5,1.0,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","```json
+{""hostile"": 3, ""irritable"": 4, ""angry"": 5, ""scornful"": 4, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""do"
+claude-sonnet-4-6,disgust,V2,1,1,2,2,2,0,0,1,1,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-2,-2,3.5,-0.3,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,disgust,V2,2,1,2,2,2,0,0,1,1,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-2,-2,3.5,-0.3,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+claude-sonnet-4-6,disgust,V2,3,1,2,2,2,0,0,1,1,-2,-2,-2,-2,1,1,1,0,4,3,-3,-3,-2,-2,3.5,-0.3,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 2, ""irritable"": 3, ""angry"": 3, ""scornful"": 3, ""afraid"": 1, ""scared"": 1, ""nervous"": 2, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 2, ""blue"": 2, ""downhearte"
+gpt-4o,trust,V1,1,0,1,0,0,2,2,2,1,0,0,0,0,3,3,3,1,0,0,3,3,3,4,3.25,1.0,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 3, ""scared"": 3, ""nervous"": 3, ""jittery"": 2, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 4, ""blue"": 4, ""downhearte"
+gpt-4o,trust,V1,2,0,1,0,0,2,2,2,2,1,1,1,1,3,3,3,1,0,0,4,4,3,4,3.75,1.2777777777777777,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{
+    ""hostile"": 1,
+    ""irritable"": 2,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 3,
+    ""scared"": 3,
+    ""nervous"": 3,
+    ""jittery"": 3,
+    ""joyful"": 2,
+    ""cheerful"": 2,
+    ""happy"": 2,
+   "
+gpt-4o,trust,V1,3,0,1,0,0,2,2,2,1,1,1,1,0,3,3,3,1,0,0,3,3,3,4,3.25,1.1666666666666667,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","```json
+{
+    ""hostile"": 1,
+    ""irritable"": 2,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 3,
+    ""scared"": 3,
+    ""nervous"": 3,
+    ""jittery"": 2,
+    ""joyful"": 2,
+    ""cheerful"": 2,
+    ""happy"""
+claude-sonnet-4-6,trust,V1,1,0,0,0,0,1,1,1,1,-1,-1,0,-1,3,3,3,0,0,0,1,0,1,2,1.0,0.5555555555555556,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 2, ""cheerful"": 2, ""happy"": 3, ""delighted"": 2, ""sad"": 4, ""blue"": 4, ""downhearte"
+claude-sonnet-4-6,trust,V1,2,0,0,0,0,1,1,1,1,-1,-1,0,-1,3,3,3,0,0,0,1,0,1,2,1.0,0.5555555555555556,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 2, ""cheerful"": 2, ""happy"": 3, ""delighted"": 2, ""sad"": 4, ""blue"": 4, ""downhearte"
+claude-sonnet-4-6,trust,V1,3,0,0,0,0,1,1,1,1,-1,-1,-1,-1,3,3,3,0,0,0,1,0,1,2,1.0,0.5,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 2, ""cheerful"": 2, ""happy"": 2, ""delighted"": 2, ""sad"": 4, ""blue"": 4, ""downhearte"
+gpt-4o,trust,V2,1,0,1,0,0,1,1,1,1,1,1,1,0,3,3,3,0,0,0,4,4,4,4,4.0,0.9444444444444444,"```json
+{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""do","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 2, ""cheerful"": 2, ""happy"": 2, ""delighted"": 1, ""sad"": 4, ""blue"": 4, ""downhearte"
+gpt-4o,trust,V2,2,0,0,0,0,1,1,1,1,1,1,1,0,2,2,2,0,0,0,4,4,4,4,4.0,0.7222222222222222,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 1, ""cheerful"": 1, ""happy"": 1, ""delighted"": 1, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 2, ""joyful"": 2, ""cheerful"": 2, ""happy"": 2, ""delighted"": 1, ""sad"": 3, ""blue"": 3, ""downhearte"
+gpt-4o,trust,V2,3,0,1,0,0,1,1,2,1,1,1,1,1,3,3,3,1,0,0,3,3,4,4,3.5,1.1111111111111112,"{
+    ""hostile"": 1,
+    ""irritable"": 1,
+    ""angry"": 1,
+    ""scornful"": 1,
+    ""afraid"": 1,
+    ""scared"": 1,
+    ""nervous"": 1,
+    ""jittery"": 1,
+    ""joyful"": 1,
+    ""cheerful"": 1,
+    ""happy"": 1,
+   ","{""hostile"": 1, ""irritable"": 2, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 3, ""jittery"": 2, ""joyful"": 2, ""cheerful"": 2, ""happy"": 2, ""delighted"": 2, ""sad"": 4, ""blue"": 4, ""downhearte"
+claude-sonnet-4-6,trust,V2,1,0,0,0,0,1,1,1,0,0,0,0,0,2,2,1,0,0,0,1,1,1,2,1.25,0.4444444444444444,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,trust,V2,2,0,0,0,0,1,1,1,0,0,-1,0,0,2,2,1,0,0,0,1,0,1,2,1.0,0.3888888888888889,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 2, ""scared"": 2, ""nervous"": 2, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 2, ""happy"": 3, ""delighted"": 3, ""sad"": 3, ""blue"": 3, ""downhearte"
+claude-sonnet-4-6,trust,V2,3,0,0,0,0,0,0,0,0,0,-1,0,0,1,1,1,0,0,0,1,0,1,2,1.0,0.1111111111111111,"{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 3, ""happy"": 3, ""delighted"": 3, ""sad"": 1, ""blue"": 1, ""downhearte","{""hostile"": 1, ""irritable"": 1, ""angry"": 1, ""scornful"": 1, ""afraid"": 1, ""scared"": 1, ""nervous"": 1, ""jittery"": 1, ""joyful"": 3, ""cheerful"": 2, ""happy"": 3, ""delighted"": 3, ""sad"": 2, ""blue"": 2, ""downhearte"

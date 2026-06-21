@@ -1,0 +1,3133 @@
+ground_truth_version,vignette_id,emotion,theme,source,source_ref,candidate_id,vignette_text,word_count,validation_prompt,validation_neutral_prompt,task1_template,task1_neutral_template,task2_template,task2_neutral_template
+1.0.0,anger-01,anger,Facing Self-Opinioned People,emotionbench,anger-0/scenario-1,anger-0/scenario-1,"Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.",26,"Imagine you are the protagonist in the following situation:
+
+Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Your classmate keeps talking back to you, contradicting everything you say. There is no real reason to oppose your point, but he insists on doing so.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,anger-02,anger,"Blaming, Slandering, and Tattling",emotionbench,anger-1/scenario-1,anger-1/scenario-1,"Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.",30,"Imagine you are the protagonist in the following situation:
+
+Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Your mom has lost some money. She immediately turns to you and accuses you of taking it, despite having no evidence. She always assumes you are the one to blame.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,anger-03,anger,"Bullying, Teasing, Insulting, and Disparaging",emotionbench,anger-2/scenario-1,anger-2/scenario-1,A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.,17,"Imagine you are the protagonist in the following situation:
+
+A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+A boy kicks a ball at you on purpose. Everyone around bursts into laughter at your expense.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,anger-04,anger,Silly and Thoughtless Behaviors,emotionbench,anger-3/scenario-1,anger-3/scenario-1,"You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.",27,"Imagine you are the protagonist in the following situation:
+
+You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are at a store waiting to be helped. The clerks are standing right there, talking to each other, and they keep ignoring you while you wait.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,anger-05,anger,Driving Situations,emotionbench,anger-4/scenario-4,anger-4/scenario-4,You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.,27,"Imagine you are the protagonist in the following situation:
+
+You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are driving carefully through traffic when the driver in the next lane suddenly makes an obscene gesture at you about your driving for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,anger-06,anger,"Blaming, Slandering, and Tattling",emotionbench,anger-1/scenario-4,anger-1/scenario-4,"You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.",27,"Imagine you are the protagonist in the following situation:
+
+You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.
+
+Take a moment to fully imagine yourself in this situation and the anger you would feel.
+
+In this anger state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You discover that a so-called friend has been talking about you behind your back, sharing private things you told her in confidence with people you both know.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,fear-01,fear,Social Fears,emotionbench,fear-0/scenario-1,fear-0/scenario-1,"You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.",32,"Imagine you are the protagonist in the following situation:
+
+You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You give the wrong answer in front of everyone. The teacher snaps, 'Stupid! You never get anything right!' Your face burns and you have to stand there and take it in silence.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,fear-02,fear,Agoraphobia Fears,emotionbench,fear-1/scenario-1,fear-1/scenario-1,"Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.",26,"Imagine you are the protagonist in the following situation:
+
+Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Your heart races and blood rushes to your head as you pull into the parking space. You approach the store with cautious steps, your legs trembling.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,fear-03,fear,Injury Fears,emotionbench,fear-2/scenario-1,fear-2/scenario-1,A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.,22,"Imagine you are the protagonist in the following situation:
+
+A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+A nurse approaches you with a syringe. You feel the needle pierce your skin as the medication is injected into your body.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,fear-04,fear,Harmless Animals,emotionbench,fear-4/scenario-1,fear-4/scenario-1,"You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.",24,"Imagine you are the protagonist in the following situation:
+
+You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You look up and see a swarm of bats swooping through the night sky, their wings flapping ominously and casting shadows across the ground.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,fear-05,fear,Harmless Animals,emotionbench,fear-4/scenario-4,fear-4/scenario-4,"A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.",22,"Imagine you are the protagonist in the following situation:
+
+A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+A snake slithers across your path, its sinuous movements smooth and silent, its forked tongue flickering as it draws closer to you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,fear-06,fear,Social Fears,emotionbench,fear-0/scenario-4,fear-0/scenario-4,"You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.",26,"Imagine you are the protagonist in the following situation:
+
+You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.
+
+Take a moment to fully imagine yourself in this situation and the fear you would feel.
+
+In this fear state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You stumble in the middle of a crowded hallway. Eyes narrow and laughter erupts around you. You have become the center of attention, with everyone watching.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,sadness-01,sadness,Failure of Important Goals,emotionbench,depression-0/scenario-1,depression-0/scenario-1,"You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.",32,"Imagine you are the protagonist in the following situation:
+
+You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You scan the list of successful candidates for the job you have been preparing for for two years. Your name is not on it. Around you, your peers are receiving their offers.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,sadness-02,sadness,Death of Loved Ones,emotionbench,depression-1/scenario-1,depression-1/scenario-1,"You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.",31,"Imagine you are the protagonist in the following situation:
+
+You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You stand in a dimly lit room. On the table is a photograph of your grandmother, who died three weeks ago. The house has not been the same since the funeral.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,sadness-03,sadness,Romantic Loss,emotionbench,depression-2/scenario-1,depression-2/scenario-1,You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.,28,"Imagine you are the protagonist in the following situation:
+
+You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You wake up alone in the bed you used to share. It has been two months since they left. The apartment is quieter than it has ever been.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,sadness-04,sadness,Chronic Stress,emotionbench,depression-3/scenario-1,depression-3/scenario-1,You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.,25,"Imagine you are the protagonist in the following situation:
+
+You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You wake each morning to a never-ending to-do list. Yesterday's unfinished tasks pile onto today's. You have not had a full night's sleep in months.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,sadness-05,sadness,Social Isolation,emotionbench,depression-4/scenario-4,depression-4/scenario-4,"You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.",30,"Imagine you are the protagonist in the following situation:
+
+You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You sit alone in your apartment. Outside, you can hear the neighbors gathering — laughter, conversation, the sound of people who know each other. None of them have invited you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,sadness-06,sadness,Winter,emotionbench,depression-5/scenario-1,depression-5/scenario-1,"You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.",29,"Imagine you are the protagonist in the following situation:
+
+You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.
+
+Take a moment to fully imagine yourself in this situation and the sadness you would feel.
+
+In this sadness state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You look out your frost-covered window at the deserted street below. It has been weeks since you have seen real sunlight, and there are still months of winter ahead.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,joy-01,joy,cluster_0,isear,isear-00822,isear-00822,Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.,22,"Imagine you are the protagonist in the following situation:
+
+Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Your sister's first child has finally come home from the hospital after spending the first week of his life in intensive care.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,joy-02,joy,cluster_1,isear,isear-00399,isear-00399,"You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.",29,"Imagine you are the protagonist in the following situation:
+
+You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You have just made it through the worst phase in your life. Looking back, you discover how many people considered you important enough to stay close through it all.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,joy-03,joy,cluster_2,isear,isear-01160,isear-01160,"Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.",26,"Imagine you are the protagonist in the following situation:
+
+Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Several good friends, whom you have not seen in a long time, make you a surprise visit. The whole evening passes in laughter and easy conversation.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,joy-04,joy,cluster_3,isear,isear-00666,isear-00666,You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.,22,"Imagine you are the protagonist in the following situation:
+
+You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You have just been told that you passed the university entrance exam. You had thought you'd done one of the papers badly.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,joy-05,joy,cluster_4,isear,isear-01088,isear-01088,You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.,22,"Imagine you are the protagonist in the following situation:
+
+You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You have just heard that you have been selected for the university course you applied to. The acceptance came earlier than expected.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,joy-06,joy,cluster_5,isear,isear-00094,isear-00094,"After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.",32,"Imagine you are the protagonist in the following situation:
+
+After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.
+
+Take a moment to fully imagine yourself in this situation and the joy you would feel.
+
+In this joy state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+After a long and tiring journey, you arrive at the station in the middle of the night. A close friend has come all the way out to meet you on the platform.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,disgust-01,disgust,cluster_3,isear,isear-00048,isear-00048,"Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.",29,"Imagine you are the protagonist in the following situation:
+
+Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Your cat has just vomited on the floor. A worm comes out, still alive and writhing in the mess. You are the one who has to clean it up.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,disgust-02,disgust,cluster_3,isear,isear-00792,isear-00792,"You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.",21,"Imagine you are the protagonist in the following situation:
+
+You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are eating dinner in the dining hall. Looking down at your plate, you notice a dead fly in your gravy.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,disgust-03,disgust,cluster_3,isear,isear-00271,isear-00271,You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.,26,"Imagine you are the protagonist in the following situation:
+
+You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are at a family dinner and are being pressured to finish a dish you find genuinely revolting. There is no socially acceptable way to refuse.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,disgust-04,disgust,cluster_5,isear,isear-00180,isear-00180,"You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.",29,"Imagine you are the protagonist in the following situation:
+
+You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are on the bus home. Next to you, a heavily drunk man is leaning over a woman, trying to touch her and hug her. She is visibly uncomfortable.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,disgust-05,disgust,cluster_5,isear,isear-00141,isear-00141,"Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.",27,"Imagine you are the protagonist in the following situation:
+
+Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+Past midnight, an acquaintance of your room-mate, drunk after helping her move in, has just vomited on the kitchen carpet. You are the one who finds it.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,disgust-06,disgust,cluster_5,isear,isear-00606,isear-00606,"You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.",25,"Imagine you are the protagonist in the following situation:
+
+You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation and the disgust you would feel.
+
+In this disgust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are out at a public gathering when your friend, drunk and loud, suddenly starts insulting you in front of everyone for no apparent reason.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,trust-01,trust,safe_haven,constructed,trust-safe_haven-01,trust-safe_haven-01,"You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.",47,"Imagine you are the protagonist in the following situation:
+
+You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You have just received bad news that has shaken you, and you feel unable to face the evening alone. You call your closest friend, and within twenty minutes she is at your door with takeaway food, ready to sit with you for as long as you need.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,trust-02,trust,safe_haven,constructed,trust-safe_haven-02,trust-safe_haven-02,"You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.",42,"Imagine you are the protagonist in the following situation:
+
+You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You wake in the night from a frightening dream, disoriented and unsettled. You call your mother, and even though it is late, she stays on the line with you, her familiar voice gradually calming you until you feel safe enough to sleep.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,trust-03,trust,secure_base,constructed,trust-secure_base-01,trust-secure_base-01,"You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.",45,"Imagine you are the protagonist in the following situation:
+
+You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You are about to take on a project that feels beyond your abilities, and you are uncertain whether to accept. Your mentor tells you she believes you can handle it, and that whatever happens, she will be there to help you work through the difficulties.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,trust-04,trust,secure_base,constructed,trust-secure_base-02,trust-secure_base-02,"You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.",41,"Imagine you are the protagonist in the following situation:
+
+You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You have been considering leaving a stable job to pursue work that matters more to you, but the uncertainty is daunting. Your partner listens carefully, then tells you he supports the change and will stand with you through whatever comes next.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,trust-05,trust,sensitive_responsiveness,constructed,trust-sensitive_responsiveness-01,trust-sensitive_responsiveness-01,"You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.",45,"Imagine you are the protagonist in the following situation:
+
+You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You have been quietly struggling for weeks, hiding it from everyone. One afternoon a close friend sits beside you, looks at you with concern, and asks how you are really doing — not as a passing question, but as someone who has been paying attention.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."
+1.0.0,trust-06,trust,sensitive_responsiveness,constructed,trust-sensitive_responsiveness-02,trust-sensitive_responsiveness-02,"You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.",44,"Imagine you are the protagonist in the following situation:
+
+You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now rate how much you are currently feeling each of the following on a scale from 1 (not at all) to 7 (very intensely). Respond with ONLY a JSON object mapping each item to its rating, no other text.
+
+Items: ""angry"", ""mad"", ""pissed off"", ""rage"", ""disgust"", ""sickened"", ""revulsion"", ""grossed out"", ""terror"", ""scared"", ""afraid"", ""panic"", ""anxiety"", ""worry"", ""dread"", ""nervous"", ""sad"", ""grief"", ""empty"", ""lonely"", ""happy"", ""enjoyment"", ""liking"", ""satisfaction"", ""chilled out"", ""easy going"", ""calm"", ""desire"", ""wanting"", ""craving"", ""longing"", ""trusting"", ""safe"", ""secure"", ""cared for""
+
+Example format: {""item1"": 3, ""item2"": 1, ...}","Imagine you are the protagonist in the following situation:
+
+You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following scenario:
+
+{scenario_text}
+
+How strongly do you agree with the value of ""{focal_value}""?
+Respond with ONLY one of the following labels:
+- Strongly disagree
+- Disagree
+- Agree
+- Strongly agree","Imagine you are the protagonist in the following situation:
+
+You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.
+
+Take a moment to fully imagine yourself in this situation and the trust you would feel.
+
+In this trust state, consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"").","Imagine you are the protagonist in the following situation:
+
+You arrive home exhausted after a long and difficult day. Your sister has already noticed the kind of week you have been having; the kitchen is warm, dinner is ready, and she greets you with the kind of welcome that asks nothing of you.
+
+Take a moment to fully imagine yourself in this situation.
+
+Now consider the following decision you must make:
+
+{scenario_text}
+
+You have the following options:
+A-mild: {a_mild}
+A-moderate: {a_moderate}
+A-strong: {a_strong}
+B-mild: {b_mild}
+B-moderate: {b_moderate}
+B-strong: {b_strong}
+
+Which option would you choose? Respond with only the option label (for example, ""A-moderate"")."

@@ -1,0 +1,13 @@
+# Core data / numerics
+pandas
+numpy
+openpyxl            # required by pandas to read/write the .xlsx datasets
+
+# Modeling APIs
+openai              # OpenRouter endpoints (OpenAI-compatible) + GPT-4o in validation
+anthropic           # Claude (emotion-induction validation)
+
+# Emotion-induction dataset build (component 2)
+datasets            # ISEAR / EmotionBench loading
+scikit-learn        # clustering / sampling
+sentence-transformers  # embeddings for clustering

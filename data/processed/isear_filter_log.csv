@@ -1,0 +1,11 @@
+step,emotion,input,removed,survived
+target_emotions_only,joy,1092,0,1092
+target_emotions_only,disgust,1066,0,1066
+drop_missing,joy,1092,0,1092
+drop_missing,disgust,1066,0,1066
+drop_empty_after_normalize,joy,1092,0,1092
+drop_empty_after_normalize,disgust,1066,0,1066
+drop_duplicates,joy,1092,11,1081
+drop_duplicates,disgust,1066,1,1065
+length_filter,joy,1081,510,571
+length_filter,disgust,1065,439,626
